@@ -1,0 +1,15 @@
+WORK ORDER: add a CSV export to the report page
+
+1. Add a button "Export as CSV" under the table.
+2. The file has the same columns as the table, in the same order.
+3. Dates are written as year-month-day.
+4. Text that holds a comma or a quote is put in quotes.
+5. An empty table gives a file with the header line only.
+6. Write a test for each of the points 2 to 5.
+7. Run all tests and show the output.
+
+WHAT YOU MUST NOT DO
+8. Do not change the database.
+9. Do not change any other page.
+10. Do not send the file anywhere. It is saved on the computer of the user.
+11. When a test fails twice for the same reason, stop and ask me.
