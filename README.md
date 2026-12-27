@@ -6,7 +6,7 @@ Did the AI receive your whole prompt? A first line, a last line and a small chec
 
 You paste a long order into a chat box, a terminal or a tool. Somewhere on the way it is cut. No error comes, because half an order still reads like an order. The AI starts to work, and the part that never arrived is often the last one: what it must **not** do.
 
-It happened to me. I sent an order of 33,785 bytes, and 30,114 bytes arrived. The AI saw that the text broke off, filled the gap by itself from an older order, wrote that into its record, and worked on. The missing end reached it only later.
+It happened to me. I sent an order of 33,785 bytes, and 30,114 bytes arrived. I will tell what the AI did next in a video on YouTube, [@tomforce](https://www.youtube.com/@tomforce).
 
 ## See it happen
 
